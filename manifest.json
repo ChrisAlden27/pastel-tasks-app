@@ -1,0 +1,19 @@
+
+{
+  "name": "Pastel Tasks",
+  "short_name": "PastelTasks",
+  "description": "A clean, modern productivity app with a soothing pastel theme.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#fdfcf0",
+  "theme_color": "#eac4d5",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/4345/4345573.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
